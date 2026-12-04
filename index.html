@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="todo-card">
+    <header class="page-header">
+      <p class="eyebrow">A little more organized</p>
+      <h1>My To-Do List</h1>
+      <p class="subtitle">Keep track of what you need to get done.</p>
+    </header>
+
+    <form id="task-form" class="task-form">
+      <label class="visually-hidden" for="task-input">New task</label>
+      <input
+        id="task-input"
+        name="task"
+        type="text"
+        placeholder="What needs to be done?"
+        autocomplete="off"
+        required
+      >
+      <button type="submit">Add Task</button>
+    </form>
+
+    <section class="task-section" aria-label="Your tasks">
+      <ul id="task-list" class="task-list"></ul>
+      <p id="empty-message" class="empty-message">No tasks yet. Add one to get started!</p>
+    </section>
+  </main>
+</body>
+</html>
